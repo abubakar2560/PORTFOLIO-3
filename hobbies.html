@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hobbies - A.A.U Portfolio</title>
+
+    <style>
+        /* ===== GLOBAL ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f3f6fb;
+            color: #222;
+        }
+
+        /* ===== NAV ===== */
+        nav {
+            background: #0b1f3a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #00b4d8;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: linear-gradient(135deg, #0b1f3a, #1d4ed8);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .header h1 {
+            font-size: 40px;
+        }
+
+        .header p {
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            padding: 60px 10%;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #00b4d8;
+        }
+
+        .card h2 {
+            color: #0b1f3a;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.7;
+        }
+
+        /* ===== GRID ===== */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        /* ===== HOBBY BOX ===== */
+        .hobby {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #1d4ed8;
+            transition: 0.3s;
+        }
+
+        .hobby:hover {
+            transform: translateY(-5px);
+        }
+
+        .hobby h3 {
+            color: #0b1f3a;
+            margin-bottom: 10px;
+        }
+
+        .hobby p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #0b1f3a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="learning.html">Learning</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="Testimonial.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+        <a href="certification.html">Certifications</a>
+    </nav>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>My Hobbies</h1>
+        <p>Things I enjoy doing in my free time</p>
+    </div>
+
+    <!-- CONTENT -->
+    <section>
+
+        <div class="card">
+            <h2>🎯 About My Hobbies</h2>
+            <p>
+                In my free time, I enjoy activities that help me relax, learn new things,
+                and improve my creativity and thinking ability.
+            </p>
+        </div>
+
+        <div class="card">
+
+            <h2>🎮 My Interests</h2>
+
+            <div class="grid">
+
+                <div class="hobby">
+                    <h3>💻 Coding</h3>
+                    <p>I enjoy building websites and learning new technologies.</p>
+                </div>
+
+                <div class="hobby">
+                    <h3>📚 Learning</h3>
+                    <p>I love learning new skills in tech and business.</p>
+                </div>
+
+                <div class="hobby">
+                    <h3>🏗 Business Ideas</h3>
+                    <p>I think about real estate and construction ideas.</p>
+                </div>
+
+                <div class="hobby">
+                    <h3>🌐 Research</h3>
+                    <p>I explore new trends in technology and entrepreneurship.</p>
+                </div>
+
+                <div class="hobby">
+                    <h3>🎵 Relaxation</h3>
+                    <p>I listen to music to relax and refresh my mind.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 A.A.U Portfolio</p>
+    </footer>
+
+</body>
+
+</html>
